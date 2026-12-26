@@ -1,0 +1,6 @@
+{
+  "name": "Apb Small Finance",
+  "description": "Simple Hinglish loan application form with instant confirmation, saved application history, and EMI calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

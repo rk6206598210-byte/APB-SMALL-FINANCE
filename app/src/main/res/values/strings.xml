@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Apb Small Finance</string>
+    <string name="nav_apply">Apply</string>
+    <string name="nav_applications">Applications</string>
+    <string name="nav_pay">Pay</string>
+    <string name="nav_emi">EMI Calc</string>
+
+    <string name="hero_title">Loan Application Form</string>
+    <string name="hero_subtitle">Simple aur tez loan aavedan — apni jaankari bharo aur turant confirmation pao.</string>
+    <string name="hero_badge">Apb Small Finance</string>
+
+    <string name="label_category">Loan Type Chuno</string>
+    <string name="category_personal">Personal Loan</string>
+    <string name="category_group">Group Loan</string>
+    <string name="category_business">Business Loan</string>
+    <string name="label_group_name">Group Ka Naam</string>
+    <string name="hint_group_name">Jaise Mahila Vikas Group</string>
+    <string name="label_group_members">Group Mein Members</string>
+    <string name="hint_group_members">2 se 20 members (jaise 5)</string>
+    <string name="label_business_name">Business / Dukaan Ka Naam</string>
+    <string name="hint_business_name">Jaise Ramesh Kirana Store</string>
+    <string name="label_business_type">Business Ka Type</string>
+    <string name="label_gst_udyam">GST / Udyam Number (Optional)</string>
+    <string name="hint_gst_udyam">Jaise 22AAAAA0000A1Z5</string>
+
+    <string name="label_full_name">Poora Naam</string>
+    <string name="hint_full_name">Apna naam likho</string>
+    <string name="label_mobile">Mobile Number</string>
+    <string name="hint_mobile">10 digit mobile number</string>
+    <string name="label_pan">PAN Number</string>
+    <string name="hint_pan">Jaise ABCDE1234F</string>
+    <string name="label_address">Gaon / Sheher</string>
+    <string name="hint_address">Gaon, Sheohar</string>
+    <string name="label_amount">Kitna Loan Chahiye?</string>
+    <string name="hint_amount">Jaise 50000</string>
+    <string name="label_purpose">Loan Kis Cheez Ke Liye?</string>
+    <string name="label_income">Mahine Ki Kamai</string>
+    <string name="hint_income">Jaise 15000</string>
+
+    <string name="btn_apply">Apply Karo</string>
+    <string name="btn_new_application">Naya Application</string>
+    <string name="btn_view_applications">Applications Dekho</string>
+    <string name="btn_apply_with_amount">Is Amount Ke Liye Apply Karo</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_close">Band Karo</string>
+
+    <string name="err_name_required">Kripya apna poora naam likho</string>
+    <string name="err_mobile_invalid">Mobile number 10 digit ka hona chahiye</string>
+    <string name="err_address_required">Gaon ya sheher ka naam likho</string>
+    <string name="err_amount_invalid">Sahi loan amount darj karo (kam se kam ₹1,000)</string>
+    <string name="err_income_invalid">Mahine ki sahi kamai darj karo</string>
+
+    <string name="empty_apps_title">Abhi koi application nahi</string>
+    <string name="empty_apps_subtitle">Apply tab se apna pehla loan application bharo. Sabhi applications yahan surakshit save rahenge.</string>
+    <string name="apps_header_title">Meri Applications</string>
+    <string name="apps_total_label">Total Requested</string>
+    <string name="apps_count_label">Saved Applications</string>
+    <string name="local_storage_note">Note: Yeh form aur applications sirf aapke phone mein save hote hain. Kisi bank server ko data nahi bheja jata.</string>
+
+    <string name="emi_title">EMI Calculator</string>
+    <string name="emi_subtitle">Apply karne se pehle mahine ki kist (EMI) ka andaaza lagao.</string>
+    <string name="emi_monthly_label">Mahine Ki EMI</string>
+    <string name="emi_principal_label">Loan Amount (Principal)</string>
+    <string name="emi_interest_label">Total Byaj (Interest)</string>
+    <string name="emi_total_label">Total Chukaana</string>
+    <string name="emi_rate_label">Byaj Dar (Saalana %)</string>
+    <string name="emi_tenure_label">Samay (Mahine)</string>
+    <string name="delete_confirm_title">Application Delete Karein?</string>
+    <string name="delete_confirm_msg">Kya aap sach mein yeh application hataana chahte hain? Yeh wapas nahi aayega.</string>
+
+    <string name="cd_hero_banner">Apb Small Finance illustration showing home, scooter, shop, and education icons</string>
+    <string name="cd_empty_apps">No saved loan applications yet</string>
+    <string name="cd_clear_field">Clear input</string>
+    <string name="cd_delete_app">Delete application</string>
+
+    <string name="pay_title">Payment / EMI Bhugtan</string>
+    <string name="pay_subtitle">UPI app (GPay, PhonePe, Paytm, BHIM) ke zariye surakshit payment karein.</string>
+    <string name="pay_receiver_title">Receiver UPI Details</string>
+    <string name="pay_receiver_upi_label">UPI ID</string>
+    <string name="pay_receiver_upi_hint">Jaise merchant@upi</string>
+    <string name="pay_receiver_name_label">Receiver Naam</string>
+    <string name="pay_receiver_name_hint">Jaise Apb Small Finance</string>
+    <string name="pay_save_upi">Save Karo</string>
+    <string name="pay_amount_label">Kitna Payment Karna Hai?</string>
+    <string name="pay_amount_hint">Jaise 2500</string>
+    <string name="pay_note_label">Payment Ka Vivaran (Optional)</string>
+    <string name="pay_note_hint">Jaise EMI Kist - March</string>
+    <string name="pay_btn_upi">UPI Se Pay Karo</string>
+    <string name="pay_btn_emi">EMI Pay Karo</string>
+    <string name="pay_history_title">Payment History</string>
+    <string name="pay_history_empty">Abhi koi payment record nahi hai.</string>
+    <string name="pay_no_upi_app">Is device mein koi UPI app (GPay, PhonePe, Paytm, BHIM) install nahi mila.</string>
+    <string name="pay_disclaimer">Payment aapke installed UPI app ke zariye seedha hota hai. Apb Small Finance aapka UPI PIN store nahi karta.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_cd_open">Open settings</string>
+    <string name="settings_cd_back">Go back</string>
+    <string name="settings_appearance_title">App Theme</string>
+    <string name="settings_default_loan_title">Default Loan Category</string>
+    <string name="settings_upi_title">Receiver UPI Settings</string>
+    <string name="settings_data_title">Data &amp; Backup</string>
+    <string name="settings_export_summary">Summary Share / Backup</string>
+    <string name="settings_clear_apps">Sabhi Applications Clear Karein</string>
+    <string name="settings_clear_payments">Payment History Clear Karein</string>
+    <string name="settings_clear_apps_confirm">Kya aap sabhi saved loan applications delete karna chahte hain?</string>
+    <string name="settings_clear_payments_confirm">Kya aap sabhi payment history records delete karna chahte hain?</string>
+    <string name="settings_about_title">About App</string>
+
+    <string name="cibil_dialog_title">CIBIL Score Check</string>
+    <string name="cibil_btn_check">CIBIL Check</string>
+    <string name="cibil_btn_save">Score Save Karo</string>
+    <string name="cibil_official_title">Official Bureau Portal Se Check Karein</string>
+    <string name="cibil_official_note">Asli CIBIL score sirf official bureau website par PAN / mobile OTP verification ke baad hi milta hai. Neeche se official portal khol kar score dekhein aur yahan record karein.</string>
+    <string name="cibil_score_label">Apna Asli CIBIL Score Darj Karein (300–900)</string>
+    <string name="cibil_score_hint">Jaise 750</string>
+    <string name="cibil_score_error">CIBIL score 300 se 900 ke beech hona chahiye</string>
+    <string name="cibil_copy_pan">PAN Copy</string>
+    <string name="cibil_pan_copied">PAN clipboard mein copy ho gaya</string>
+
+    <string name="label_selfie">Selfie Photo</string>
+    <string name="selfie_helper">Applicant ki saaf selfie photo khichein ya gallery se chunein.</string>
+    <string name="selfie_btn_camera">Selfie Lo</string>
+    <string name="selfie_btn_gallery">Gallery</string>
+    <string name="selfie_btn_retake">Dobara Lo</string>
+    <string name="selfie_btn_remove">Photo Hatao</string>
+    <string name="selfie_camera_denied">Camera permission nahi mili. Settings se allow karein ya Gallery se photo chunein.</string>
+    <string name="selfie_camera_unavailable">Is device mein camera app uplabdh nahi mila. Gallery se photo chunein.</string>
+    <string name="selfie_cd_preview">Applicant selfie photo</string>
+</resources>
